@@ -1,3 +1,5 @@
 **/.ipynb_checkpoints
 **/random
 __pycache__/
+**/**.typ
+**/**.pdf
